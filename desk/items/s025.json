@@ -1,0 +1,34 @@
+{
+  "item_id": "s025",
+  "title": "s025 · Special Operations Warrior Foundation",
+  "points": 3,
+  "check_kind": "creator",
+  "agree": 1,
+  "slot_path": "data/s025/data.json",
+  "brief": "Independently check SPECIAL OPERATIONS WARRIOR FOUNDATION (EIN 521183585, IRS mailing address in TAMPA, FL). Identify one current scholarship or document a closed, unrelated or unconfirmed route. Verify the legal entity, service area and actual sponsor instructions. Read README.md for the exact JSON format. Never include applicant information.",
+  "acceptance": "Submit original CC0 facts, dated evidence, criteria, next action and scope. Run node tools/desk-check/local.mjs data/s025/data.json. A person reviews the source before acceptance. Do not treat historic assistance as an award.",
+  "detail": {
+    "summary": "Independently check SPECIAL OPERATIONS WARRIOR FOUNDATION (EIN 521183585, IRS mailing address in TAMPA, FL). Identify one current scholarship or document a closed, unrelated or unconfirmed route. Verify the legal entity, service area and actual sponsor instructions. Read README.md for the exact JSON format. Never include applicant information.",
+    "effort": "light",
+    "tier": "starter",
+    "measures": [
+      "Primary sponsor evidence",
+      "Accurate application route",
+      "Dates and limitations",
+      "Original CC0 description"
+    ]
+  },
+  "spec": {
+    "tier": "starter",
+    "agree": 1,
+    "canonical_file": "data.json",
+    "allowed_licences": [
+      "CC0-1.0"
+    ],
+    "require_attested_original": true,
+    "limits": {
+      "max_bytes": 65536,
+      "sorted_keys": true
+    }
+  }
+}

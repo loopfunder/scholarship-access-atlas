@@ -1,0 +1,9 @@
+.gauntlet-out/
+node_modules/
+/_site/
+/dist/
+/catalog.json
+
+/reviews.json
+/data/index.json
+/desk/bootstrap-supabase.sql

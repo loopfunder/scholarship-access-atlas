@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Scholarship Access Atlas · LoopFunder</title>
+<meta name="description" content="Help families find scholarship application instructions. Explore nonprofit sponsors and contribute a source-backed review on LoopFunder.">
+<link rel="stylesheet" href="./src/style.css">
+<script type="module" src="./src/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="https://loopfunder.com/help-build">
+    <svg aria-hidden="true" viewBox="0 0 36 36"><path d="M2 6q8-2 16 4 8-6 16-4v22q-8-2-16 4-8-6-16-4Z" fill="#164c43"/><path d="M18 10v22" stroke="#fbf8ee" stroke-width="2"/><circle cx="27" cy="9" r="6" fill="#eca845"/></svg>
+    LoopFunder <small>Help Build</small></a>
+  <nav aria-label="Project links"><a href="#data">Open data</a><a href="https://littlewinstoday.com/family-resources">Little Wins</a></nav>
+</div></header>
+<main>
+  <section class="hero wrap">
+    <div class="intro">
+      <p class="kicker">Community research &nbsp; / &nbsp; Education</p>
+      <h1>Scholarship<br>Access Atlas</h1>
+      <p>Help a student find the right application. Pick a nonprofit, follow the evidence and explain what a family can do next.</p>
+      <div class="links"><a class="cta" id="contribute" href="https://loopfunder.com/help-build/scholarship-access-atlas">Contribute on LoopFunder</a><a href="#guide">How it works</a></div>
+    </div>
+    <aside aria-label="Project progress">
+      <svg viewBox="0 0 444 170" aria-hidden="true" class="art">
+        <defs>
+          <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0v6" stroke="#fff1cc" stroke-width="2"/></pattern>
+          <g id="tree"><path fill="#1e584c" d="M-13 0q-2-29 13-62 14 27 13 62Z"/><path d="M0 6v-43" stroke="#92bc93" stroke-width="2"/></g>
+        </defs>
+        <circle cx="315" cy="72" r="61" fill="#fac35d"/>
+        <path d="M17 127Q68 34 135 77T246 87Q340 29 414 113V148H17Z" fill="#d6e3cc"/>
+        <path d="M20 132Q74 74 153 97T308 98Q374 82 423 129L407 148H28Z" fill="#93bc99"/>
+        <path d="M63 45q14-7 28 3 8-13 24-12M327 42q8-4 18 3 6-9 15-7" fill="none" stroke="#163f39" stroke-width="2.6" stroke-linecap="round"/>
+        <g transform="translate(155,0)">
+          <path d="M65 54V11" stroke="#164c43" stroke-width="3"/>
+          <path d="M66 10l38 7-38 9Z" fill="#d96539"/>
+          <path fill="#1a5146" d="M-8 79 65 40 138 79v8H-8Z"/>
+          <circle cx="65" cy="66" r="10" fill="#f8cf70"/>
+          <path fill="#f8f2de" d="M1 87h128v50H1Z"/>
+          <path fill="#436f60" d="M12 91h17v43H12ZM38 91h17v43H38ZM75 91h17v43H75ZM101 91h17v43h-17Z"/>
+          <path d="M-4 134h138v7H-4Z" fill="#164c43"/>
+        </g>
+        <use href="#tree" transform="translate(118,133) scale(1.26)"/><use href="#tree" transform="translate(87,137) scale(.8)"/>
+        <use href="#tree" transform="translate(319,133) scale(1.15)"/><use href="#tree" transform="translate(352,139) scale(.74)"/>
+        <path d="M7 119q127-10 213 25 72-30 214-25l-22 27q-96-7-192 18-70-23-192-18Z" fill="#164c43"/>
+        <path d="M19 111q96-7 201 32 93-41 204-32l-18 28q-96-2-186 21-93-26-186-21Z" fill="#fce9b9" stroke="#164c43" stroke-width="2"/>
+        <path d="M31 121q99-2 175 26m196-26q-89-3-165 26M220 143v17" stroke="#bd8143" stroke-width="2" fill="none"/>
+      </svg>
+      <strong id="progress">Loading sponsors…</strong>
+      <progress aria-labelledby="progress" id="meter"></progress>
+      <p id="invite"></p>
+    </aside>
+  </section>
+  <section class="wrap research" id="sponsors">
+    <div class="bar"><h2>Explore sponsors</h2><span role="status" id="count"></span></div>
+    <p>Mailing addresses come from IRS records. A sponsor may serve students elsewhere. Select any row for details.</p>
+    <noscript>Enable JavaScript to search or download the source files below.</noscript>
+    <form id="filters">
+      <fieldset id="controls" disabled>
+        <label>Search<input type="search" name="q" placeholder="Sponsor, city, EIN or task ID" autocomplete="off"></label>
+        <label>Mailing state<select id="state" name="state"><option value="">All states</option></select></label>
+        <label>Review status<select id="status" name="status"><option value="">All reviews</option><option value="pending">Awaiting review</option><option value="reviewed">Reviewed</option></select></label>
+        <label>Sample<select name="sample"><option value="">Both groups</option><option value="priority">Priority</option><option value="random">Random</option></select></label>
+        <button type="reset">Clear filters</button>
+      </fieldset>
+    </form>
+    <div id="records"></div>
+  </section>
+  <section class="wrap lower">
+    <article id="guide">
+      <h2>How it works</h2>
+      <ol>
+        <li>Choose a sponsor and find its task ID on <a href="https://loopfunder.com/help-build/scholarship-access-atlas">LoopFunder</a>. Check availability there before starting.</li>
+        <li>Look up the sponsor’s official application instructions. Confirm its identity, service area, requirements and deadline.</li>
+        <li>Write a short original summary with a source link and date. Leave out personal information. The project owner reviews submissions before they appear here.</li>
+      </ol>
+      <details id="activity"><summary>Check task activity on LoopFunder</summary>
+        <p id="live-status" role="status">Checking the task board…</p><ul id="live-constructions"></ul>
+      </details>
+    </article>
+    <article id="data">
+      <h2>Open data</h2>
+      <p>The priority group comes from the top of the list by past assistance. The random group samples the remaining sponsors. Historical totals may include noncash aid. They cannot tell you how much a student could receive today.</p>
+      <div class="links"><a href="./sponsors.json" download>Download sponsors</a><a href="./reviews.json" download>Download reviews</a></div>
+      <p class="meta">JSON files · Sources include the <a href="https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf">IRS nonprofit register</a> and <a href="https://www.irs.gov/statistics/soi-tax-stats-annual-extract-of-tax-exempt-organization-financial-data">Form 990 returns filed in 2025</a>. Use the sponsor’s official instructions to confirm current terms.</p>
+    </article>
+  </section>
+</main>
+<footer><div class="wrap bar"><span>Scholarship Access Atlas</span><a href="https://littlewinstoday.com/family-resources">Find family resources at Little Wins</a></div></footer>
+</body>
+</html>

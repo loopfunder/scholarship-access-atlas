@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "licence": "CC0-1.0",
+  "allowedLicences": [
+    "CC0-1.0"
+  ],
+  "requireAttestedOriginal": true,
+  "catalog": "data",
+  "index": "data/index.json",
+  "checker": "data-check.mjs",
+  "stage": "data-check",
+  "slotKind": "file",
+  "probeFile": "data.json",
+  "agree": 1,
+  "registry": "build-data-index.mjs",
+  "seedIds": [],
+  "specs": true,
+  "use": {
+    "licence": "CC0-1.0",
+    "formats": [
+      "application/json"
+    ],
+    "index": "data/index.json",
+    "probeFile": "data.json",
+    "load": "Read sponsors.json for the research list and reviews.json for approved evidence. Match on ein.",
+    "catalogUrl": "https://loopfunder.com/catalog/scholarship-access-atlas.json",
+    "useUrl": "https://loopfunder.com/projects/scholarship-access-atlas/use.txt"
+  },
+  "pages": [
+    "index.html",
+    "src",
+    "vendor",
+    "data",
+    "thumbs",
+    "shots",
+    "release",
+    "LICENSE",
+    "use.txt"
+  ]
+}
