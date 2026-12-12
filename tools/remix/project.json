@@ -22,7 +22,7 @@
     ],
     "code": "Apache-2.0",
     "credit": "optional",
-    "summary": "Every piece is CC0-1.0 public domain: use, change and sell it with no conditions. Credit is optional; a suggested line is given.",
+    "summary": "Contributors dedicate original factual records to the public domain under CC0. Linked sources retain their own terms.",
     "credit_line": "records from Scholarship Access Atlas (Loopfunder) by their credited makers, CC0-1.0.",
     "credits_intro": [
       "Every piece below is dedicated to the public domain under CC0-1.0.",
@@ -34,5 +34,6 @@
     ]
   },
   "probe_file": "data.json",
-  "agree": 1
+  "agree": 1,
+  "harm_notice": "Historical assistance does not establish present funding or eligibility. Confirm current conditions with the sponsor."
 }

@@ -28,7 +28,8 @@ function canonicalOneLine(value) {
   return JSON.stringify(JSON.parse(stableStringify(value)));
 }
 
-function csvCell(raw) {
+export function csvCell(raw) {
+  if (typeof raw === "string" && /^\s*[=+@-]/.test(raw)) raw = "'"+raw;
   if (raw === null || raw === undefined) return '';
   const str = typeof raw === 'object' ? JSON.stringify(raw) : String(raw);
   if (/[",\r\n]/.test(str)) return `"${str.replace(/"/g, '""')}"`;
